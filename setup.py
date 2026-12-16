@@ -127,7 +127,7 @@ entry_points_dict = {
 
 args = {
     'name': 'pandokia',
-    'version': '2026.1.0.5',
+    'version': '2026.1.0.99',
     'description': 'Pandokia - a test management and reporting system',
     'author': 'Mark Sienkiewicz, Vicki Laidler',
     'author_email': 'help@stsci.edu',
